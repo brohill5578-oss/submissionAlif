@@ -1,0 +1,219 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: 'Quicksand', sans-serif;
+ 
+
+  margin: 0;
+ 
+  display: flex;
+  flex-direction: column;
+}
+ 
+header.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  padding-block: 1rem;
+  margin-inline: auto;
+ 
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+ 
+  z-index: 9999;
+}
+ 
+header.navbar-container .logo img {
+  width: 300px;
+  margin-right: 350px;
+}
+ 
+header.navbar-container .nav-list ul {
+  padding-left: 0;
+ 
+  display: flex;
+  justify-content: center;
+  gap: 2rem 1rem;
+}
+ 
+header.navbar-container .nav-list li {
+  list-style-type: none;
+}
+ 
+header.navbar-container .nav-list li a {
+  padding: 0.5rem 1.5rem;
+  border-radius: 999px;
+ 
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: black;
+ 
+  transition: all 0.2s ease-in-out;
+}
+ 
+header.navbar-container .nav-list li:hover a {
+  background-color: #425c77;
+  color: grey;
+}
+ 
+main {
+  flex: 1;
+ 
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 2rem 4rem;
+ 
+  display: flex;
+  align-items: center;
+}
+ 
+main .content {
+  flex: 1;
+ 
+  display: flex;
+  align-items: center;
+}
+ 
+main .content .content-description {
+  flex: 1 1;
+}
+ 
+aside.sidebar{
+  width: 1500px;
+  min-height: 2000px;
+  padding:20px;
+  border-radius:12px;
+  background:aliceblue;
+  box-shadow:0 4px 12px burlywood;
+}
+
+.sidebar-content{
+  text-align:center;
+}
+
+.sidebar .profile-website{
+  width:100%;
+  max-width:280px;
+  height:auto;
+  display:block;
+  margin:0 auto;
+  object-fit:contain;
+}
+
+.sidebar h3 {
+  font-size: 1.5rem;
+  color: dodgerblue;
+  margin-bottom: 0.8rem;
+}
+
+.sidebar p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: lightgreen;
+}
+
+main .content .content-description .title {
+  margin-block: 1rem;
+ 
+  font-size: 3.5rem;
+}
+ 
+main .content .content-description p {
+  font-size: 1.2rem;
+  line-height: 2rem;
+  border: 2px solid black;
+  border-radius: 1rem;
+  padding: 20px;
+}
+ 
+main .content .content-description button {
+  padding: 0.8rem 2.5rem;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  margin-block-start: 1rem;
+ 
+  background-color: #2d3e50;
+ 
+  font-family: 'Quicksand', sans-serif;
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+ 
+  cursor: pointer;
+  transition: all 0.15s ease-in;
+}
+ 
+main .content .content-description button:hover {
+  border: 3px solid #2d3e50;
+  background-color: transparent;
+ 
+  color: #2d3e50;
+}
+ 
+main .content .content-image {
+  flex: 1;
+ 
+  display: flex;
+}
+ 
+main aside .content-image img {
+  width: 200px;
+  min-width: 250px;
+  margin: auto;
+}
+ 
+main footer {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-end: 0;
+}
+ 
+
+footer .social-media ul {
+  padding: 1.5rem 1rem;
+ 
+  margin: auto;
+  background-color: #2d3e50;
+
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 90px;
+}
+ 
+footer .social-media li {
+  list-style-type: none;
+}
+ 
+footer .social-media li a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: rgb(0, 0, 0);
+ 
+  transition: all 0.1s ease-in-out;
+}
+ 
+footer .social-media li a:hover {
+  color: #d8d989;
+}
+
+
+.sinchan-logo-container {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.sinchan-logo {
+  width: 50%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
